@@ -1,0 +1,433 @@
+<scheme name="Akemi Homura (Dark)" version="142" parent_scheme="Darcula">
+  <metaInfo>
+    <property name="created">2026-08-19</property>
+    <property name="ide">PyCharm</property>
+    <property name="ideVersion">2024.1</property>
+    <property name="originalScheme">Akemi Homura (Dark)</property>
+  </metaInfo>
+  <colors>
+    <!-- Editor Canvas -->
+    <option name="ADDED_LINES_COLOR" value="437357" />
+    <option name="CARET_COLOR" value="C78FFF" />
+    <option name="CARET_ROW_COLOR" value="231E30" />
+    <option name="CONSOLE_BACKGROUND_KEY" value="13101A" />
+    <option name="DELETED_LINES_COLOR" value="783545" />
+    <option name="DOCUMENTATION_COLOR" value="211C2D" />
+    <option name="FILESTATUS_ADDED" value="88D49E" />
+    <option name="FILESTATUS_DELETED" value="E06C75" />
+    <option name="FILESTATUS_MODIFIED" value="7EA8F8" />
+    <option name="FILESTATUS_UNKNOWN" value="E5C07B" />
+    <option name="FOLDED_TEXT_BORDER_COLOR" value="3D3055" />
+    <option name="GUTTER_BACKGROUND" value="181520" />
+    <option name="INDENT_GUIDE" value="282136" />
+    <option name="SELECTED_INDENT_GUIDE" value="4E3F6B" />
+    <option name="LINE_NUMBERS_COLOR" value="554E69" />
+    <option name="LINE_NUMBER_ON_CARET_ROW_COLOR" value="B886EE" />
+    <option name="MATCHED_BRACES_PEN_COLOR" value="C78FFF" />
+    <option name="MODIFIED_LINES_COLOR" value="3C5778" />
+    <option name="NOTIFICATION_BACKGROUND" value="251F33" />
+    <option name="RIGHT_MARGIN_COLOR" value="2B243B" />
+    <option name="SELECTED_TEARLINE_COLOR" value="634D8A" />
+    <option name="SELECTION_BACKGROUND" value="382B52" />
+    <option name="SELECTION_FOREGROUND" value="FFFFFF" />
+    <option name="SOFT_WRAP_SIGN_COLOR" value="554E69" />
+    <option name="TEARLINE_COLOR" value="2B243B" />
+    <option name="VISUAL_INDENT_GUIDE" value="282136" />
+    <option name="WHITESPACES" value="332B45" />
+
+    <!-- VCS Diff Colors -->
+    <option name="DIFF_INSERTED" value="1C3829" />
+    <option name="DIFF_DELETED" value="421D28" />
+    <option name="DIFF_MODIFIED" value="1E2F4C" />
+    <option name="DIFF_CONFLICT" value="4C2323" />
+
+    <!-- Terminal & Console ANSI Colors -->
+    <option name="CONSOLE_BLACK" value="181520" />
+    <option name="CONSOLE_RED" value="E06C75" />
+    <option name="CONSOLE_GREEN" value="88D49E" />
+    <option name="CONSOLE_YELLOW" value="E5C07B" />
+    <option name="CONSOLE_BLUE" value="7EA8F8" />
+    <option name="CONSOLE_MAGENTA" value="B886EE" />
+    <option name="CONSOLE_CYAN" value="66C2CD" />
+    <option name="CONSOLE_WHITE" value="D5D1E4" />
+    <option name="CONSOLE_DARKGRAY" value="5E5673" />
+    <option name="CONSOLE_LIGHT_RED" value="FF858F" />
+    <option name="CONSOLE_LIGHT_GREEN" value="A6EBB9" />
+    <option name="CONSOLE_LIGHT_YELLOW" value="F5D799" />
+    <option name="CONSOLE_LIGHT_BLUE" value="A3C4FC" />
+    <option name="CONSOLE_LIGHT_MAGENTA" value="D9B0FF" />
+    <option name="CONSOLE_LIGHT_CYAN" value="8EE0EB" />
+    <option name="CONSOLE_LIGHT_WHITE" value="FFFFFF" />
+  </colors>
+  <attributes>
+    <!-- Base Editor Syntax -->
+    <option name="TEXT">
+      <value>
+        <option name="FOREGROUND" value="D5D1E4" />
+        <option name="BACKGROUND" value="181520" />
+      </value>
+    </option>
+    <option name="DEFAULT_KEYWORD">
+      <value>
+        <option name="FOREGROUND" value="B886EE" />
+        <option name="FONT_TYPE" value="1" />
+      </value>
+    </option>
+    <option name="DEFAULT_IDENTIFIER">
+      <value>
+        <option name="FOREGROUND" value="D5D1E4" />
+      </value>
+    </option>
+    <option name="DEFAULT_FUNCTION_DECLARATION">
+      <value>
+        <option name="FOREGROUND" value="7EA8F8" />
+        <option name="FONT_TYPE" value="1" />
+      </value>
+    </option>
+    <option name="DEFAULT_FUNCTION_CALL">
+      <value>
+        <option name="FOREGROUND" value="7EA8F8" />
+      </value>
+    </option>
+    <option name="DEFAULT_CLASS_NAME">
+      <value>
+        <option name="FOREGROUND" value="E5C07B" />
+        <option name="FONT_TYPE" value="1" />
+      </value>
+    </option>
+    <option name="DEFAULT_INTERFACE_NAME">
+      <value>
+        <option name="FOREGROUND" value="E5C07B" />
+      </value>
+    </option>
+    <option name="DEFAULT_STRING">
+      <value>
+        <option name="FOREGROUND" value="88D49E" />
+      </value>
+    </option>
+    <option name="DEFAULT_VALID_STRING_ESCAPE">
+      <value>
+        <option name="FOREGROUND" value="66C2CD" />
+        <option name="FONT_TYPE" value="1" />
+      </value>
+    </option>
+    <option name="DEFAULT_INVALID_STRING_ESCAPE">
+      <value>
+        <option name="FOREGROUND" value="E06C75" />
+        <option name="EFFECT_COLOR" value="E06C75" />
+        <option name="EFFECT_TYPE" value="2" />
+      </value>
+    </option>
+    <option name="DEFAULT_NUMBER">
+      <value>
+        <option name="FOREGROUND" value="E09F67" />
+      </value>
+    </option>
+    <option name="DEFAULT_CONSTANT">
+      <value>
+        <option name="FOREGROUND" value="E5C07B" />
+        <option name="FONT_TYPE" value="2" />
+      </value>
+    </option>
+    <option name="DEFAULT_LOCAL_VARIABLE">
+      <value>
+        <option name="FOREGROUND" value="D5D1E4" />
+      </value>
+    </option>
+    <option name="DEFAULT_GLOBAL_VARIABLE">
+      <value>
+        <option name="FOREGROUND" value="E5A475" />
+      </value>
+    </option>
+    <option name="DEFAULT_PARAMETER">
+      <value>
+        <option name="FOREGROUND" value="B4ABD1" />
+        <option name="FONT_TYPE" value="2" />
+      </value>
+    </option>
+    <option name="DEFAULT_LINE_COMMENT">
+      <value>
+        <option name="FOREGROUND" value="635C75" />
+        <option name="FONT_TYPE" value="2" />
+      </value>
+    </option>
+    <option name="DEFAULT_BLOCK_COMMENT">
+      <value>
+        <option name="FOREGROUND" value="635C75" />
+        <option name="FONT_TYPE" value="2" />
+      </value>
+    </option>
+    <option name="DEFAULT_DOC_COMMENT">
+      <value>
+        <option name="FOREGROUND" value="6F6884" />
+        <option name="FONT_TYPE" value="2" />
+      </value>
+    </option>
+    <option name="DEFAULT_DOC_COMMENT_TAG">
+      <value>
+        <option name="FOREGROUND" value="A872E5" />
+        <option name="FONT_TYPE" value="1" />
+      </value>
+    </option>
+    <option name="DEFAULT_DOC_COMMENT_TAG_VALUE">
+      <value>
+        <option name="FOREGROUND" value="B886EE" />
+      </value>
+    </option>
+    <option name="DEFAULT_METADATA">
+      <value>
+        <option name="FOREGROUND" value="E5C07B" />
+      </value>
+    </option>
+    <option name="DEFAULT_OPERATION_SIGN">
+      <value>
+        <option name="FOREGROUND" value="A872E5" />
+      </value>
+    </option>
+    <option name="DEFAULT_COMMA">
+      <value>
+        <option name="FOREGROUND" value="A872E5" />
+      </value>
+    </option>
+    <option name="DEFAULT_DOT">
+      <value>
+        <option name="FOREGROUND" value="A872E5" />
+      </value>
+    </option>
+    <option name="DEFAULT_SEMICOLON">
+      <value>
+        <option name="FOREGROUND" value="A872E5" />
+      </value>
+    </option>
+    <option name="DEFAULT_PARENTHS">
+      <value>
+        <option name="FOREGROUND" value="B2AAC9" />
+      </value>
+    </option>
+    <option name="DEFAULT_BRACKETS">
+      <value>
+        <option name="FOREGROUND" value="B2AAC9" />
+      </value>
+    </option>
+    <option name="DEFAULT_BRACES">
+      <value>
+        <option name="FOREGROUND" value="B2AAC9" />
+      </value>
+    </option>
+
+    <!-- Python Specific Syntax -->
+    <option name="PY.KEYWORD">
+      <value>
+        <option name="FOREGROUND" value="B886EE" />
+        <option name="FONT_TYPE" value="1" />
+      </value>
+    </option>
+    <option name="PY.KEYWORD_ARGUMENT">
+      <value>
+        <option name="FOREGROUND" value="D09EEA" />
+      </value>
+    </option>
+    <option name="PY.BUILTIN_NAME">
+      <value>
+        <option name="FOREGROUND" value="66C2CD" />
+      </value>
+    </option>
+    <option name="PY.PREDEFINED_DEFINITION">
+      <value>
+        <option name="FOREGROUND" value="7EA8F8" />
+        <option name="FONT_TYPE" value="1" />
+      </value>
+    </option>
+    <option name="PY.PREDEFINED_USAGE">
+      <value>
+        <option name="FOREGROUND" value="66C2CD" />
+      </value>
+    </option>
+    <option name="PY.FUNC_DEFINITION">
+      <value>
+        <option name="FOREGROUND" value="7EA8F8" />
+        <option name="FONT_TYPE" value="1" />
+      </value>
+    </option>
+    <option name="PY.CLASS_DEFINITION">
+      <value>
+        <option name="FOREGROUND" value="E5C07B" />
+        <option name="FONT_TYPE" value="1" />
+      </value>
+    </option>
+    <option name="PY.SELF_PARAMETER">
+      <value>
+        <option name="FOREGROUND" value="D47EAC" />
+        <option name="FONT_TYPE" value="2" />
+      </value>
+    </option>
+    <option name="PY.DECORATOR">
+      <value>
+        <option name="FOREGROUND" value="E5C07B" />
+      </value>
+    </option>
+    <option name="PY.DOCSTRING">
+      <value>
+        <option name="FOREGROUND" value="6F6884" />
+        <option name="FONT_TYPE" value="2" />
+      </value>
+    </option>
+    <option name="PY.STRING.U">
+      <value>
+        <option name="FOREGROUND" value="88D49E" />
+      </value>
+    </option>
+    <option name="PY.STRING.B">
+      <value>
+        <option name="FOREGROUND" value="76C892" />
+      </value>
+    </option>
+    <option name="PY.FSTRING_FORMAT_SPEC">
+      <value>
+        <option name="FOREGROUND" value="66C2CD" />
+      </value>
+    </option>
+    <option name="PY.TYPE_HINT">
+      <value>
+        <option name="FOREGROUND" value="A4B2E6" />
+      </value>
+    </option>
+    <option name="PY.NESTED_FUNC_DEFINITION">
+      <value>
+        <option name="FOREGROUND" value="7EA8F8" />
+      </value>
+    </option>
+    <option name="PY.COMMA">
+      <value>
+        <option name="FOREGROUND" value="A872E5" />
+      </value>
+    </option>
+    <option name="PY.DOT">
+      <value>
+        <option name="FOREGROUND" value="A872E5" />
+      </value>
+    </option>
+    <option name="PY.OPERATION_SIGN">
+      <value>
+        <option name="FOREGROUND" value="A872E5" />
+      </value>
+    </option>
+
+    <!-- Errors and Warnings -->
+    <option name="ERRORS_ATTRIBUTES">
+      <value>
+        <option name="EFFECT_COLOR" value="E06C75" />
+        <option name="ERROR_STRIPE_COLOR" value="E06C75" />
+        <option name="EFFECT_TYPE" value="2" />
+      </value>
+    </option>
+    <option name="WARNING_ATTRIBUTES">
+      <value>
+        <option name="EFFECT_COLOR" value="E5C07B" />
+        <option name="ERROR_STRIPE_COLOR" value="E5C07B" />
+        <option name="EFFECT_TYPE" value="2" />
+      </value>
+    </option>
+    <option name="INFO_ATTRIBUTES">
+      <value>
+        <option name="EFFECT_COLOR" value="66C2CD" />
+        <option name="ERROR_STRIPE_COLOR" value="66C2CD" />
+        <option name="EFFECT_TYPE" value="2" />
+      </value>
+    </option>
+    <option name="TODO_DEFAULT_ATTRIBUTES">
+      <value>
+        <option name="FOREGROUND" value="F5D799" />
+        <option name="FONT_TYPE" value="3" />
+        <option name="ERROR_STRIPE_COLOR" value="F5D799" />
+      </value>
+    </option>
+
+    <!-- Markdown & Text -->
+    <option name="MARKDOWN_HEADER_LEVEL_1">
+      <value>
+        <option name="FOREGROUND" value="B886EE" />
+        <option name="FONT_TYPE" value="1" />
+      </value>
+    </option>
+    <option name="MARKDOWN_HEADER_LEVEL_2">
+      <value>
+        <option name="FOREGROUND" value="7EA8F8" />
+        <option name="FONT_TYPE" value="1" />
+      </value>
+    </option>
+    <option name="MARKDOWN_HEADER_LEVEL_3">
+      <value>
+        <option name="FOREGROUND" value="E5C07B" />
+        <option name="FONT_TYPE" value="1" />
+      </value>
+    </option>
+    <option name="MARKDOWN_HEADER_LEVEL_4">
+      <value>
+        <option name="FOREGROUND" value="88D49E" />
+        <option name="FONT_TYPE" value="1" />
+      </value>
+    </option>
+    <option name="MARKDOWN_CODE_SPAN">
+      <value>
+        <option name="FOREGROUND" value="E5C07B" />
+        <option name="BACKGROUND" value="211C2D" />
+      </value>
+    </option>
+    <option name="MARKDOWN_CODE_BLOCK">
+      <value>
+        <option name="FOREGROUND" value="D5D1E4" />
+        <option name="BACKGROUND" value="14111C" />
+      </value>
+    </option>
+    <option name="MARKDOWN_LINK_DESTINATION">
+      <value>
+        <option name="FOREGROUND" value="66C2CD" />
+      </value>
+    </option>
+
+    <!-- JSON & YAML -->
+    <option name="JSON.PROPERTY_KEY">
+      <value>
+        <option name="FOREGROUND" value="7EA8F8" />
+      </value>
+    </option>
+    <option name="JSON.STRING">
+      <value>
+        <option name="FOREGROUND" value="88D49E" />
+      </value>
+    </option>
+    <option name="JSON.NUMBER">
+      <value>
+        <option name="FOREGROUND" value="E09F67" />
+      </value>
+    </option>
+    <option name="JSON.KEYWORD">
+      <value>
+        <option name="FOREGROUND" value="B886EE" />
+      </value>
+    </option>
+
+    <!-- HTML & XML -->
+    <option name="HTML_TAG_NAME">
+      <value>
+        <option name="FOREGROUND" value="B886EE" />
+      </value>
+    </option>
+    <option name="HTML_ATTRIBUTE_NAME">
+      <value>
+        <option name="FOREGROUND" value="E5C07B" />
+      </value>
+    </option>
+    <option name="HTML_ATTRIBUTE_VALUE">
+      <value>
+        <option name="FOREGROUND" value="88D49E" />
+      </value>
+    </option>
+    <option name="HTML_ENTITY_REFERENCE">
+      <value>
+        <option name="FOREGROUND" value="66C2CD" />
+      </value>
+    </option>
+  </attributes>
+</scheme>

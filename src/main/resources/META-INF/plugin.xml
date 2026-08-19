@@ -1,0 +1,36 @@
+<idea-plugin>
+    <id>com.github.wastongura.homura.theme</id>
+    <name>Akemi Homura Theme</name>
+    <version>1.0.0</version>
+    <vendor email="jikerplus@gmail.com" url="https://github.com/WastonGura/homura-theme">WastonGura</vendor>
+
+    <!-- Compatible with 2023.1 and newer versions of IntelliJ/PyCharm -->
+    <idea-version since-build="231.0"/>
+
+    <description><![CDATA[
+    <h1>Akemi Homura Theme</h1>
+    <p>A sophisticated, aesthetic dark theme inspired by <b>Akemi Homura</b> from <i>Puella Magi Madoka Magica</i>.</p>
+    <ul>
+        <li><b>Obsidian & Deep Night Violet</b> background tones for eye comfort during long coding sessions.</li>
+        <li><b>Soul Gem Violet (#B886EE)</b> highlights for key syntax structures.</li>
+        <li><b>Time Shield Brass Gold (#E5C07B)</b> for classes, types, and constants.</li>
+        <li><b>Subtle Magic Green (#88D49E)</b> for strings and literals.</li>
+        <li>Optimized specifically for Python and PyCharm development.</li>
+    </ul>
+    ]]></description>
+
+    <change-notes><![CDATA[
+    <h3>1.0.0</h3>
+    <ul>
+        <li>Initial release of Akemi Homura Theme.</li>
+        <li>Full dark UI color palette with obsidian and night violet.</li>
+        <li>Comprehensive syntax highlighting rules optimized for Python, Markdown, JSON, and VCS diffs.</li>
+    </ul>
+    ]]></change-notes>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <themeProvider id="com.github.wastongura.homura.theme.dark" path="/theme/homura.theme.json"/>
+    </extensions>
+</idea-plugin>
