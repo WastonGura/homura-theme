@@ -4,7 +4,7 @@ plugins {
 }
 
 group = "com.github.wastongura"
-version = "1.0.2"
+version = "1.0.3"
 
 repositories {
     mavenCentral()
@@ -23,7 +23,7 @@ intellijPlatform {
     pluginConfiguration {
         id = "com.github.wastongura.homura.theme"
         name = "Akemi Homura Theme"
-        version = "1.0.2"
+        version = "1.0.3"
         vendor {
             name = "WastonGura"
             email = "jikerplus@gmail.com"

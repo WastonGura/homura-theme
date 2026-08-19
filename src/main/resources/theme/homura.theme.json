@@ -2,7 +2,7 @@
   "name": "Akemi Homura (Dark)",
   "author": "WastonGura",
   "dark": true,
-  "editorColorsScheme": "/theme/homura.xml",
+  "editorColorsScheme": "/colorSchemes/homura.xml",
   "colors": {
     "background": "#181520",
     "backgroundSecondary": "#13101A",

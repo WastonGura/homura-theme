@@ -1,7 +1,7 @@
 <idea-plugin>
     <id>com.github.wastongura.homura.theme</id>
     <name>Akemi Homura Theme</name>
-    <version>1.0.2</version>
+    <version>1.0.3</version>
     <vendor email="jikerplus@gmail.com" url="https://github.com/WastonGura/homura-theme">WastonGura</vendor>
 
     <!-- Compatible with 2023.1 and newer versions of IntelliJ/PyCharm -->
@@ -20,19 +20,11 @@
     ]]></description>
 
     <change-notes><![CDATA[
-    <h3>1.0.2</h3>
+    <h3>1.0.3</h3>
     <ul>
+        <li>Fixed color scheme resource path to /colorSchemes/homura for automatic scheme binding in PyCharm.</li>
         <li>Fixed Caret Row Color (current line background) to dark night violet.</li>
         <li>Fixed multi-line mouse selection to deep amethyst purple (no blue selection).</li>
-        <li>Registered bundledColorScheme for guaranteed auto-activation in PyCharm Editor Color Scheme.</li>
-    </ul>
-    <h3>1.0.1</h3>
-    <ul>
-        <li>Refined syntax highlighting and removed default beige/yellow highlight blocks.</li>
-    </ul>
-    <h3>1.0.0</h3>
-    <ul>
-        <li>Initial release of Akemi Homura Theme.</li>
     </ul>
     ]]></change-notes>
 
@@ -40,6 +32,6 @@
 
     <extensions defaultExtensionNs="com.intellij">
         <themeProvider id="com.github.wastongura.homura.theme.dark" path="/theme/homura.theme.json"/>
-        <bundledColorScheme path="/theme/homura.xml"/>
+        <bundledColorScheme path="/colorSchemes/homura"/>
     </extensions>
 </idea-plugin>
