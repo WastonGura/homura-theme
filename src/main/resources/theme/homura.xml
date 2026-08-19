@@ -15,22 +15,22 @@
     <option name="DOCUMENTATION_COLOR" value="211C2D" />
     <option name="FILESTATUS_ADDED" value="88D49E" />
     <option name="FILESTATUS_DELETED" value="E06C75" />
-    <option name="FILESTATUS_MODIFIED" value="7EA8F8" />
-    <option name="FILESTATUS_UNKNOWN" value="E5C07B" />
+    <option name="FILESTATUS_MODIFIED" value="C78FFF" />
+    <option name="FILESTATUS_UNKNOWN" value="CBB7F5" />
     <option name="FOLDED_TEXT_BORDER_COLOR" value="3D3055" />
     <option name="GUTTER_BACKGROUND" value="181520" />
     <option name="INDENT_GUIDE" value="282136" />
-    <option name="SELECTED_INDENT_GUIDE" value="4E3F6B" />
-    <option name="LINE_NUMBERS_COLOR" value="554E69" />
-    <option name="LINE_NUMBER_ON_CARET_ROW_COLOR" value="B886EE" />
+    <option name="SELECTED_INDENT_GUIDE" value="534173" />
+    <option name="LINE_NUMBERS_COLOR" value="5E5673" />
+    <option name="LINE_NUMBER_ON_CARET_ROW_COLOR" value="C78FFF" />
     <option name="MATCHED_BRACES_PEN_COLOR" value="C78FFF" />
-    <option name="MODIFIED_LINES_COLOR" value="3C5778" />
+    <option name="MODIFIED_LINES_COLOR" value="5A437C" />
     <option name="NOTIFICATION_BACKGROUND" value="251F33" />
     <option name="RIGHT_MARGIN_COLOR" value="2B243B" />
-    <option name="SELECTED_TEARLINE_COLOR" value="634D8A" />
-    <option name="SELECTION_BACKGROUND" value="382B52" />
+    <option name="SELECTED_TEARLINE_COLOR" value="73559E" />
+    <option name="SELECTION_BACKGROUND" value="3E305C" />
     <option name="SELECTION_FOREGROUND" value="FFFFFF" />
-    <option name="SOFT_WRAP_SIGN_COLOR" value="554E69" />
+    <option name="SOFT_WRAP_SIGN_COLOR" value="5E5673" />
     <option name="TEARLINE_COLOR" value="2B243B" />
     <option name="VISUAL_INDENT_GUIDE" value="282136" />
     <option name="WHITESPACES" value="332B45" />
@@ -38,14 +38,14 @@
     <!-- VCS Diff Colors -->
     <option name="DIFF_INSERTED" value="1C3829" />
     <option name="DIFF_DELETED" value="421D28" />
-    <option name="DIFF_MODIFIED" value="1E2F4C" />
+    <option name="DIFF_MODIFIED" value="2F2248" />
     <option name="DIFF_CONFLICT" value="4C2323" />
 
     <!-- Terminal & Console ANSI Colors -->
     <option name="CONSOLE_BLACK" value="181520" />
     <option name="CONSOLE_RED" value="E06C75" />
     <option name="CONSOLE_GREEN" value="88D49E" />
-    <option name="CONSOLE_YELLOW" value="E5C07B" />
+    <option name="CONSOLE_YELLOW" value="CBB7F5" />
     <option name="CONSOLE_BLUE" value="7EA8F8" />
     <option name="CONSOLE_MAGENTA" value="B886EE" />
     <option name="CONSOLE_CYAN" value="66C2CD" />
@@ -53,7 +53,7 @@
     <option name="CONSOLE_DARKGRAY" value="5E5673" />
     <option name="CONSOLE_LIGHT_RED" value="FF858F" />
     <option name="CONSOLE_LIGHT_GREEN" value="A6EBB9" />
-    <option name="CONSOLE_LIGHT_YELLOW" value="F5D799" />
+    <option name="CONSOLE_LIGHT_YELLOW" value="E4D4FF" />
     <option name="CONSOLE_LIGHT_BLUE" value="A3C4FC" />
     <option name="CONSOLE_LIGHT_MAGENTA" value="D9B0FF" />
     <option name="CONSOLE_LIGHT_CYAN" value="8EE0EB" />
@@ -67,6 +67,75 @@
         <option name="BACKGROUND" value="181520" />
       </value>
     </option>
+    <option name="SELECTION_ATTRIBUTES">
+      <value>
+        <option name="BACKGROUND" value="3E305C" />
+        <option name="FOREGROUND" value="FFFFFF" />
+      </value>
+    </option>
+
+    <!-- Caret & Occurrences Highlighting (Purple Soul Gem glow instead of Beige/Yellow) -->
+    <option name="IDENTIFIER_UNDER_CARET_ATTRIBUTES">
+      <value>
+        <option name="BACKGROUND" value="342749" />
+        <option name="EFFECT_COLOR" value="A872E5" />
+        <option name="ERROR_STRIPE_COLOR" value="A872E5" />
+        <option name="EFFECT_TYPE" value="4" />
+      </value>
+    </option>
+    <option name="WRITE_IDENTIFIER_UNDER_CARET_ATTRIBUTES">
+      <value>
+        <option name="BACKGROUND" value="40264F" />
+        <option name="EFFECT_COLOR" value="D09EEA" />
+        <option name="ERROR_STRIPE_COLOR" value="D09EEA" />
+        <option name="EFFECT_TYPE" value="4" />
+      </value>
+    </option>
+    <option name="SEARCH_RESULT_ATTRIBUTES">
+      <value>
+        <option name="BACKGROUND" value="4C2C73" />
+        <option name="EFFECT_COLOR" value="C78FFF" />
+        <option name="ERROR_STRIPE_COLOR" value="C78FFF" />
+      </value>
+    </option>
+    <option name="TEXT_SEARCH_RESULT_ATTRIBUTES">
+      <value>
+        <option name="BACKGROUND" value="422368" />
+        <option name="EFFECT_COLOR" value="B886EE" />
+        <option name="ERROR_STRIPE_COLOR" value="B886EE" />
+      </value>
+    </option>
+    <option name="INJECTED_LANGUAGE_FRAGMENT">
+      <value>
+        <option name="BACKGROUND" value="1E1929" />
+      </value>
+    </option>
+    <option name="MATCHED_BRACE_ATTRIBUTES">
+      <value>
+        <option name="BACKGROUND" value="3B2D54" />
+        <option name="FONT_TYPE" value="1" />
+        <option name="EFFECT_COLOR" value="C78FFF" />
+        <option name="EFFECT_TYPE" value="4" />
+      </value>
+    </option>
+    <option name="UNMATCHED_BRACE_ATTRIBUTES">
+      <value>
+        <option name="FOREGROUND" value="E06C75" />
+      </value>
+    </option>
+    <option name="LIVE_TEMPLATE_ATTRIBUTES">
+      <value>
+        <option name="EFFECT_COLOR" value="B886EE" />
+      </value>
+    </option>
+    <option name="DEFAULT_HIGHLIGHTED_REFERENCE">
+      <value>
+        <option name="EFFECT_COLOR" value="B886EE" />
+        <option name="EFFECT_TYPE" value="1" />
+      </value>
+    </option>
+
+    <!-- Base Syntax Highlighting -->
     <option name="DEFAULT_KEYWORD">
       <value>
         <option name="FOREGROUND" value="B886EE" />
@@ -91,13 +160,13 @@
     </option>
     <option name="DEFAULT_CLASS_NAME">
       <value>
-        <option name="FOREGROUND" value="E5C07B" />
+        <option name="FOREGROUND" value="CBB7F5" />
         <option name="FONT_TYPE" value="1" />
       </value>
     </option>
     <option name="DEFAULT_INTERFACE_NAME">
       <value>
-        <option name="FOREGROUND" value="E5C07B" />
+        <option name="FOREGROUND" value="CBB7F5" />
       </value>
     </option>
     <option name="DEFAULT_STRING">
@@ -120,12 +189,12 @@
     </option>
     <option name="DEFAULT_NUMBER">
       <value>
-        <option name="FOREGROUND" value="E09F67" />
+        <option name="FOREGROUND" value="E5A4D0" />
       </value>
     </option>
     <option name="DEFAULT_CONSTANT">
       <value>
-        <option name="FOREGROUND" value="E5C07B" />
+        <option name="FOREGROUND" value="D4B3FF" />
         <option name="FONT_TYPE" value="2" />
       </value>
     </option>
@@ -136,7 +205,7 @@
     </option>
     <option name="DEFAULT_GLOBAL_VARIABLE">
       <value>
-        <option name="FOREGROUND" value="E5A475" />
+        <option name="FOREGROUND" value="D4B3FF" />
       </value>
     </option>
     <option name="DEFAULT_PARAMETER">
@@ -176,7 +245,7 @@
     </option>
     <option name="DEFAULT_METADATA">
       <value>
-        <option name="FOREGROUND" value="E5C07B" />
+        <option name="FOREGROUND" value="CBB7F5" />
       </value>
     </option>
     <option name="DEFAULT_OPERATION_SIGN">
@@ -251,19 +320,19 @@
     </option>
     <option name="PY.CLASS_DEFINITION">
       <value>
-        <option name="FOREGROUND" value="E5C07B" />
+        <option name="FOREGROUND" value="CBB7F5" />
         <option name="FONT_TYPE" value="1" />
       </value>
     </option>
     <option name="PY.SELF_PARAMETER">
       <value>
-        <option name="FOREGROUND" value="D47EAC" />
+        <option name="FOREGROUND" value="E28FBA" />
         <option name="FONT_TYPE" value="2" />
       </value>
     </option>
     <option name="PY.DECORATOR">
       <value>
-        <option name="FOREGROUND" value="E5C07B" />
+        <option name="FOREGROUND" value="CBB7F5" />
       </value>
     </option>
     <option name="PY.DOCSTRING">
@@ -323,8 +392,8 @@
     </option>
     <option name="WARNING_ATTRIBUTES">
       <value>
-        <option name="EFFECT_COLOR" value="E5C07B" />
-        <option name="ERROR_STRIPE_COLOR" value="E5C07B" />
+        <option name="EFFECT_COLOR" value="CBB7F5" />
+        <option name="ERROR_STRIPE_COLOR" value="CBB7F5" />
         <option name="EFFECT_TYPE" value="2" />
       </value>
     </option>
@@ -337,9 +406,9 @@
     </option>
     <option name="TODO_DEFAULT_ATTRIBUTES">
       <value>
-        <option name="FOREGROUND" value="F5D799" />
+        <option name="FOREGROUND" value="D4B3FF" />
         <option name="FONT_TYPE" value="3" />
-        <option name="ERROR_STRIPE_COLOR" value="F5D799" />
+        <option name="ERROR_STRIPE_COLOR" value="D4B3FF" />
       </value>
     </option>
 
@@ -358,7 +427,7 @@
     </option>
     <option name="MARKDOWN_HEADER_LEVEL_3">
       <value>
-        <option name="FOREGROUND" value="E5C07B" />
+        <option name="FOREGROUND" value="CBB7F5" />
         <option name="FONT_TYPE" value="1" />
       </value>
     </option>
@@ -370,7 +439,7 @@
     </option>
     <option name="MARKDOWN_CODE_SPAN">
       <value>
-        <option name="FOREGROUND" value="E5C07B" />
+        <option name="FOREGROUND" value="CBB7F5" />
         <option name="BACKGROUND" value="211C2D" />
       </value>
     </option>
@@ -399,7 +468,7 @@
     </option>
     <option name="JSON.NUMBER">
       <value>
-        <option name="FOREGROUND" value="E09F67" />
+        <option name="FOREGROUND" value="E5A4D0" />
       </value>
     </option>
     <option name="JSON.KEYWORD">
@@ -416,7 +485,7 @@
     </option>
     <option name="HTML_ATTRIBUTE_NAME">
       <value>
-        <option name="FOREGROUND" value="E5C07B" />
+        <option name="FOREGROUND" value="CBB7F5" />
       </value>
     </option>
     <option name="HTML_ATTRIBUTE_VALUE">

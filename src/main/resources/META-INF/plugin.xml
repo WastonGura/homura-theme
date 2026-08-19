@@ -1,7 +1,7 @@
 <idea-plugin>
     <id>com.github.wastongura.homura.theme</id>
     <name>Akemi Homura Theme</name>
-    <version>1.0.0</version>
+    <version>1.0.1</version>
     <vendor email="jikerplus@gmail.com" url="https://github.com/WastonGura/homura-theme">WastonGura</vendor>
 
     <!-- Compatible with 2023.1 and newer versions of IntelliJ/PyCharm -->
@@ -13,18 +13,22 @@
     <ul>
         <li><b>Obsidian & Deep Night Violet</b> background tones for eye comfort during long coding sessions.</li>
         <li><b>Soul Gem Violet (#B886EE)</b> highlights for key syntax structures.</li>
-        <li><b>Time Shield Brass Gold (#E5C07B)</b> for classes, types, and constants.</li>
+        <li><b>Crystal Lilac (#CBB7F5)</b> for classes, types, and decorators.</li>
         <li><b>Subtle Magic Green (#88D49E)</b> for strings and literals.</li>
         <li>Optimized specifically for Python and PyCharm development.</li>
     </ul>
     ]]></description>
 
     <change-notes><![CDATA[
+    <h3>1.0.1</h3>
+    <ul>
+        <li>Refined editor selection color to luminous deep violet purple instead of default blue.</li>
+        <li>Eliminated default yellowish/beige occurrence and search highlight boxes in favor of Soul Gem amethyst tones.</li>
+        <li>Optimized class names, decorators, and constant highlights for cleaner contrast.</li>
+    </ul>
     <h3>1.0.0</h3>
     <ul>
         <li>Initial release of Akemi Homura Theme.</li>
-        <li>Full dark UI color palette with obsidian and night violet.</li>
-        <li>Comprehensive syntax highlighting rules optimized for Python, Markdown, JSON, and VCS diffs.</li>
     </ul>
     ]]></change-notes>
 

@@ -6,7 +6,7 @@ import shutil
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 RESOURCES_DIR = os.path.join(BASE_DIR, "src", "main", "resources")
 DIST_DIR = os.path.join(BASE_DIR, "dist")
-VERSION = "1.0.0"
+VERSION = "1.0.1"
 PLUGIN_NAME = f"homura-theme-{VERSION}"
 
 def build():
@@ -21,7 +21,6 @@ def build():
             for file in files:
                 abs_file = os.path.join(root, file)
                 rel_file = os.path.relpath(abs_file, RESOURCES_DIR)
-                # Standardize path separators for zip
                 arcname = rel_file.replace(os.path.sep, '/')
                 jar.write(abs_file, arcname)
                 print(f"  + {arcname}")
@@ -35,10 +34,6 @@ def build():
     print("\n✅ Build succeeded!")
     print(f"📦 Plugin JAR: {jar_path}")
     print(f"📦 Plugin ZIP: {zip_path}")
-    print("\n👉 To install in PyCharm:")
-    print("   1. Open PyCharm -> Settings (Ctrl+Alt+S / Preferences on macOS)")
-    print("   2. Go to 'Plugins' -> Click the ⚙️ gear icon -> 'Install Plugin from Disk...'")
-    print(f"   3. Select '{zip_path}' (or '{jar_path}') and restart/apply!")
 
 if __name__ == "__main__":
     build()
