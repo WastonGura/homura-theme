@@ -6,7 +6,7 @@ import shutil
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 RESOURCES_DIR = os.path.join(BASE_DIR, "src", "main", "resources")
 DIST_DIR = os.path.join(BASE_DIR, "dist")
-VERSION = "1.0.1"
+VERSION = "1.0.2"
 PLUGIN_NAME = f"homura-theme-{VERSION}"
 
 def build():

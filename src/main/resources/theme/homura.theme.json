@@ -15,6 +15,7 @@
     "selectionBackground": "#3E305C",
     "selectionForeground": "#FFFFFF",
     "selectionInactiveBackground": "#2B2140",
+    "caretRowColor": "#241E33",
     "curseRed": "#E06C75",
     "magicGreen": "#88D49E",
     "magicCyan": "#66C2CD",
@@ -87,8 +88,20 @@
       "background": "background",
       "foreground": "foreground",
       "shortcutForeground": "accentSecondary",
-      "selectionBackground": "selectionBackground",
-      "selectionForeground": "selectionForeground"
+      "selectionBackground": "#3E305C",
+      "selectionForeground": "#FFFFFF",
+      "inactiveSelectionBackground": "#2B2140",
+      "caretRowColor": "#241E33"
+    },
+    "EditorPane": {
+      "selectionBackground": "#3E305C",
+      "selectionForeground": "#FFFFFF",
+      "inactiveSelectionBackground": "#2B2140"
+    },
+    "Selection": {
+      "background": "#3E305C",
+      "foreground": "#FFFFFF",
+      "inactiveBackground": "#2B2140"
     },
     "EditorTabs": {
       "background": "backgroundSecondary",
@@ -110,21 +123,21 @@
     "List": {
       "background": "backgroundSecondary",
       "foreground": "foreground",
-      "selectionBackground": "selectionBackground",
+      "selectionBackground": "#3E305C",
       "selectionForeground": "#FFFFFF",
       "hoverBackground": "#221C2F"
     },
     "Menu": {
       "background": "#1E1A29",
       "foreground": "foreground",
-      "selectionBackground": "selectionBackground",
+      "selectionBackground": "#3E305C",
       "selectionForeground": "#FFFFFF",
       "separatorColor": "border"
     },
     "MenuItem": {
       "background": "#1E1A29",
       "foreground": "foreground",
-      "selectionBackground": "selectionBackground",
+      "selectionBackground": "#3E305C",
       "selectionForeground": "#FFFFFF",
       "acceleratorForeground": "foregroundMuted"
     },
@@ -189,7 +202,7 @@
     "Table": {
       "background": "backgroundSecondary",
       "foreground": "foreground",
-      "selectionBackground": "selectionBackground",
+      "selectionBackground": "#3E305C",
       "selectionForeground": "#FFFFFF",
       "gridColor": "border",
       "sortIconColor": "accentSecondary",
@@ -204,7 +217,7 @@
     "TextField": {
       "background": "backgroundTertiary",
       "foreground": "foreground",
-      "selectionBackground": "selectionBackground",
+      "selectionBackground": "#3E305C",
       "selectionForeground": "#FFFFFF",
       "caretColor": "#C78FFF"
     },
@@ -235,7 +248,7 @@
     "Tree": {
       "background": "backgroundSecondary",
       "foreground": "foreground",
-      "selectionBackground": "selectionBackground",
+      "selectionBackground": "#3E305C",
       "selectionForeground": "#FFFFFF",
       "selectionInactiveBackground": "#251F33",
       "hoverBackground": "#201A2C",
